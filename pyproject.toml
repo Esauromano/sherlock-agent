@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sherlock-agent"
+version = "1.0.0"
+description = "AI Agent Harness, LangGraph autonomous workflow, MCP Server & Web UI for sherlock-project OSINT username auditing with anti-false-positive verification."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+authors = [{name = "Esauromano", email = "esauromano@gmail.com"}]
+keywords = [
+  "sherlock",
+  "osint",
+  "mcp",
+  "model-context-protocol",
+  "agent-harness",
+  "harness",
+  "ai-agents",
+  "llm",
+  "model",
+  "langgraph",
+  "cybersecurity",
+  "digital-footprint",
+]
+dependencies = [
+  "sherlock-project>=0.16.0",
+  "langgraph>=1.0.0",
+  "langchain-core>=1.0.0",
+  "fastapi>=0.115.0",
+  "uvicorn>=0.32.0",
+  "httpx>=0.27.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+sherlock-agent = "sherlock_agent.cli:main"
+sherlock-agent-mcp = "sherlock_agent.mcp_server:main"
+
+[tool.setuptools.packages.find]
+include = ["sherlock_agent*"]

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sherlock-agent": {
+      "command": "/Users/Jairo/dev/Projects/sherlock-agent/launcher_mcp.sh",
+      "args": []
+    }
+  }
+}
